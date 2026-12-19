@@ -1,0 +1,90 @@
+{
+  "ws13": [
+    "0 Setup and pre-session audio",
+    "30:21 Welcome",
+    "30:55 Adaptable robot policies | Karl Pertsch",
+    "54:49 Pretraining and adaptation | Sherry Yang",
+    "1:31:38 Multisensory continual learning",
+    "1:42:17 Bi-Lipschitz regularized pretraining",
+    "1:50:31 Break and room audio",
+    "2:19:20 Robot pretraining and adaptation | Siddharth Karamcheti"
+  ],
+  "ws19": [
+    "0 Welcome and introduction",
+    "7:11 Invited talk | Alex Xia",
+    "32:08 Invited talk | Karen Liu",
+    "1:09:16 Spotlight instructions",
+    "1:10:44 T-Rex · Tactile-reactive dexterous manipulation",
+    "1:15:47 EgoEngine",
+    "1:20:41 Do as I Do",
+    "1:25:10 ToolCraft",
+    "1:29:26 SimDuoReal",
+    "1:35:52 DexAgent",
+    "1:41:16 FACT",
+    "1:48:04 Invited talk | Jitendra Malik",
+    "2:21:38 Invited talk | Ankur Handa (schedule only, ASR differs)",
+    "2:48:15 Panel on bimanual dexterous tool use",
+    "3:34:03 Awards"
+  ],
+  "ws27": [
+    "0 Setup and room audio",
+    "35:13 Opening",
+    "36:58 Quo Vadis Driving World Models | Hao Zhao",
+    "1:25:39 Simulation at Scale for Closed-Loop Autonomous Driving | Hongyang Li",
+    "2:14:38 Spotlights and break",
+    "3:01:39 Grounded 4D Worlds for Driving Decisions | Long Chen",
+    "3:33:25 Toward Grounded Autonomy | Wenhao Ding",
+    "3:56:55 Awards"
+  ],
+  "ws33": [
+    "0 Opening presentation, partial | Ran Zhang",
+    "16:18 Invited talk | Guanya Shi",
+    "40:46 Invited talk | Ken Goldberg",
+    "1:04:10 XDOF sponsor talk | Philipp Wu",
+    "1:12:00 Gemini | Wentao Yuan",
+    "1:36:50 NVIDIA | Jonathan Tremblay",
+    "2:03:32 Dexmate | Tianyu Li",
+    "2:29:35 Awards"
+  ],
+  "ws33-alt": [
+    "0 Invited talk, partial | Guanya Shi",
+    "22:47 Invited talk | Ken Goldberg",
+    "46:11 XDOF sponsor talk | Philipp Wu",
+    "53:58 Gemini | Wentao Yuan",
+    "1:18:49 NVIDIA | Jonathan Tremblay",
+    "1:45:33 Dexmate | Tianyu Li",
+    "2:11:36 Awards"
+  ],
+  "ws23": [
+    "0 Surgical autonomy closing panel · clinical needs, data and deployment | Alaa Eldin Abdelaal, Filippo Filicori, Shan Lin, Aneeq Zia, Axel Krieger",
+    "13:20 Audience Q&A · kinematic data",
+    "17:45 Indications and deployment economics",
+    "20:05 Specialized hardware and humanoids",
+    "24:10 Scaling laws in surgery",
+    "27:30 Closing discussion · research careers"
+  ],
+  "ws02": [
+    "0 Metamorphysics · overdubbed individual talk | Erwin Coumans"
+  ],
+  "ws07-excerpt": [
+    "0 BEHAVIOR Challenge · edited event highlights and awards | Magikid Robotics Lab"
+  ],
+  "ws24-reflex": [
+    "0 Reflex · Visually Grounded Reactive Humanoid Control | Weikai Huang"
+  ],
+  "ws29-abe": [
+    "0 Everything Beneath the Policy · Boston Dynamics | Yeuhi Abe and Robin Deits"
+  ],
+  "ws29-temel": [
+    "0 Everything Beneath the Policy · CMU | Zeynep Temel"
+  ],
+  "ws04-debate": [
+    "0 Do Robots Need World Models? Debate · assigned positions | Yunzhu Li (moderator), Max Zhaoshuo Li, Georgia Chalvatzaki, Chelsea Finn, Vincent Sitzmann"
+  ],
+  "day1-burgard": [
+    "0 Challenges to Realize Embodied AI · separate upload of M034 | Wolfram Burgard"
+  ],
+  "day2-shape": [
+    "0 Shape Your Body · separate upload of M080 | Nico Bohlinger"
+  ]
+}

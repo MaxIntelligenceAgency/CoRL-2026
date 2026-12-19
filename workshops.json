@@ -1,0 +1,130 @@
+{
+  "ws01": [
+    "4th Workshop on Learning Effective Abstractions for Planning (LEAP)",
+    "http://leap-workshop.github.io"
+  ],
+  "ws02": [
+    "Bringing Physics Simulation and World Models Together for Robotic Manipulation",
+    "https://corl26ws-physwm.github.io"
+  ],
+  "ws03": [
+    "Modeling Uncertainty in Robotic World Models",
+    "https://uncertainwm2026.github.io/"
+  ],
+  "ws04": [
+    "Do Robots Need World Models? A Debate on Dynamics Learning, Planning, and End-to-End Robot Learning",
+    "https://do-robots-need-world-models.github.io/"
+  ],
+  "ws05": [
+    "G2A: From Generative Models to Robot Actions",
+    "https://actiongapworkshop.github.io/"
+  ],
+  "ws06": [
+    "Sim-to-Real-to-Field: The Science of Transfer",
+    "https://sim2real2field-corl26.github.io/"
+  ],
+  "ws07": [
+    "From GPU-Accelerated Simulation to Scalable and Generalizable Real Robot Policy Learning",
+    "https://corl2026-realworld-robot-learning.github.io/"
+  ],
+  "ws08": [
+    "1st Workshop on Structured Physical Intelligence (SPIN)",
+    "https://spin-workshop.github.io/"
+  ],
+  "ws09": [
+    "Remember, Retrieve, Act: Memory for Robot Foundation Models",
+    "https://corl2026-memory.github.io/"
+  ],
+  "ws10": [
+    "Efficient Foundation Models for Real-Time Embodied AI",
+    "http://efficient-embodied-ai.github.io"
+  ],
+  "ws11": [
+    "Continually Self-Improving Robots Workshop (CSIR 2026)",
+    "https://csircorl.github.io/website/"
+  ],
+  "ws12": [
+    "Learn@Deploy: Workshop on Robot Learning at Deployment",
+    "https://learn-at-deploy.github.io/"
+  ],
+  "ws13": [
+    "Pretrain to Adapt: What Makes a Pretrained Policy Adaptable?",
+    "https://corl2026-robotcl.github.io/"
+  ],
+  "ws14": [
+    "Scaling H2R: Scaling Laws and Diversity in Human-to-Robot",
+    "http://scaling-h2r-corl.github.io/"
+  ],
+  "ws15": [
+    "\"Oops, I Erred\" — Collecting, Curating and Using Imperfect Data for Realistic Scenarios",
+    "http://workshop.oopsie-data.com/"
+  ],
+  "ws16": [
+    "Workshop on Learning from Corrections and Interventions",
+    "https://sites.google.com/view/lfcworkshopcorl2026/home"
+  ],
+  "ws18": [
+    "From Human Videos to Dexterous Robot Capability: A Hands-on Tutorial",
+    "https://nvidia-isaac.github.io/video_to_data/v2d_corl_tutorial/"
+  ],
+  "ws19": [
+    "Bimanual Dexterous Tool Use: From Contact-Rich Execution to Generalist Robot Intelligence",
+    "https://bimanual-tool.github.io/"
+  ],
+  "ws20": [
+    "The UMI Arena: From Handheld Devices to Real-World Policies",
+    "https://umi-olympics.airoa.io/"
+  ],
+  "ws21": [
+    "3rd Workshop on Dexterous Manipulation: Full-Stack Robotics on Learning and Design",
+    "https://dex-manipulation.github.io/corl2026/"
+  ],
+  "ws22": [
+    "Roadmap to Sample-Efficient Real-World Reinforcement Learning (R2RL)",
+    "https://r2rl-workshop.github.io/"
+  ],
+  "ws23": [
+    "Robot Learning on the Path to Surgical Autonomy",
+    "https://corl2026-surgical-autonomy.github.io/"
+  ],
+  "ws24": [
+    "RoboLetics 3.0: Benchmarks for Agile Physical Human-Robot Interaction",
+    "https://roboletics.github.io/corl2026/"
+  ],
+  "ws25": [
+    "Human-Centered Robot Learning and Interaction (HumanRLI): Toward Reliable and Scalable Autonomy in Human Environments",
+    "https://hc-robot-learning.github.io/"
+  ],
+  "ws26": [
+    "The Science of Physical AI Safety Workshop (SPAIS)",
+    "https://spais-ws.org"
+  ],
+  "ws27": [
+    "Grounded 4D Multimodal World Models for Autonomous Driving Decision Making",
+    "https://arlo0o.github.io/Grounded-Driving-World-Models_Workshop/"
+  ],
+  "ws28": [
+    "Spatial Intelligence and Structured Reasoning for Embodied Navigation (SISREN)",
+    "https://sisren-embodied-nav.github.io"
+  ],
+  "ws29": [
+    "Workshop on Everything Beneath the Policy: How Controllers, Hardware, Data Infrastructure Shape Robot Learning",
+    "https://beneath-the-policy.github.io/"
+  ],
+  "ws30": [
+    "Open Problems in Contact-Rich Loco-Manipulation",
+    "https://contact-rich-loco-manipulation.github.io"
+  ],
+  "ws31": [
+    "Beyond Binary Success: Diagnosing Fine-Grained Capabilities in Robot Manipulation",
+    "https://robofinemani2026.github.io/"
+  ],
+  "ws32": [
+    "Compositional Generalization for Real-World Robot Learning",
+    "https://compogen-robotics.github.io/corl2026/"
+  ],
+  "ws33": [
+    "Workshop on Agentic Robotics",
+    "https://agentic-robotics-workshop.github.io/"
+  ]
+}
